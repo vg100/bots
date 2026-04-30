@@ -1,0 +1,45 @@
+# ===== IGNORED FILES =====
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Build
+build/
+
+# Virtual environment
+venv/
+
+# Non-live Python files
+15min.py
+15minV1.py
+BOT1.py
+ema.py
+mt5.py
+Multi.py
+T1.py
+utils.py
+vgbot.py
+
+# Logs
+ema_bot.log
+
+# Text/config files
+account.txt
+entry_organized.txt
+entry.txt
+
+# Data files
+backtest_results.csv
+
+# Node
+package.json
+
+# Spec files
+vgbot.spec
+
+# MASTER folder
+MASTER/
+
+# ===== KEPT (Live) =====
